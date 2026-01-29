@@ -1,0 +1,2 @@
+vless://8d9ccaac-2cb2-4c42-9a2b-0a5a10243031@188.114.98.23:2053?path=y&security=tls&encryption=none&insecure=0&host=lin.ecoglass.ir&type=ws&sni=lin.ecoglass.ir#icv2ray
+vless://80d367e0-7050-4aae-af43-7c9f43e6a834@amir.ancvp.ancvpp.shop:110?security=none&encryption=none&host=TELEGRAM_ICV2RAY&type=tcp#icv2ray
